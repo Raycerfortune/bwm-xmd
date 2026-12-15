@@ -1,0 +1,10 @@
+node_modules
+dist
+data/bwd-xmd.db
+data/bwd-xmd.db-shm
+data/bwd-xmd.db-wal
+data/.bwd_vault.key
+data/downloads/*
+data/antidelete_media/*
+data/baileys_auth/*
+.env

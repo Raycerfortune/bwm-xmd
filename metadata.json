@@ -1,0 +1,6 @@
+{
+  "name": "BWD-XMD",
+  "description": "Next Generation WhatsApp Automation, Pairing Portal & Command Platform powered by George Bush and Dismas KE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
